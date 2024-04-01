@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon app.js",
-    "start": "node app.js"
+    "dev": "node init && nodemon app.js",
+    "start": "node init && node app.js"
   },
   "author": "ritik",
   "license": "ISC",
